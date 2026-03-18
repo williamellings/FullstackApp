@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Min Movie Watchlist 🍿</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Min Movie Watchlist</h1>
+
+        <form id="movie-form">
+            <input type="text" id="title" placeholder="Filmtitel" required>
+            <input type="text" id="director" placeholder="Regissör">
+            <input type="number" id="year" placeholder="År">
+            <input type="text" id="genre" placeholder="Genre">
+            <button type="submit">Lägg till film</button>
+        </form>
+
+        <hr>
+
+        <div id="movie-list" class="movie-grid">
+            <p>Laddar filmer...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
